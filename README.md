@@ -144,7 +144,7 @@ Classification performance may vary across datasets, acquisition conditions, and
 
 Future research includes external validation, improved feature selection, advanced fusion strategies, and uncertainty estimation.
 
-**Clinical Disclaimer:** This project is intended for academic research and is not a clinically validated diagnostic system.
+**Clinical Disclaimer:** This study was conducted using real-world mammography data to develop and evaluate deep learning and radiomics-based approaches for breast cancer classification. Although the framework was experimentally evaluated on medical imaging data, further external validation and clinical assessment are required before its use in routine patient care.
 
 ## Author
 
